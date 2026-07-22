@@ -10,10 +10,6 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     font-family: 'Poppins', sans-serif;
     color: var(--text-color);
@@ -59,11 +55,6 @@ nav .right a:last-child {
     background-color: var(--text-color);
     padding: 5px 15px;
     border-radius: 5px;
-    transition: background-color 0.2s ease;
-}
-
-nav .right a:last-child:hover {
-    background-color: var(--link-color);
 }
 
 nav .right a span {
@@ -103,12 +94,6 @@ nav .right a span {
     border-radius: 5px;
     margin-right: 10px;
     margin-bottom: 10px;
-    transition: 0.2s;
-}
-
-.hero-section .text .links a:hover {
-    color: var(--background-color);
-    background-color: var(--link-color);
 }
 
 .hero-section .headshot {
@@ -162,11 +147,6 @@ nav .right a span {
     background-color: rgba(255, 255, 255, 0.6);
     border: 1.5px solid #d3d3d3;
     border-radius: 8px;
-    transition: transform 0.2s ease;
-}
-
-.skills-section .cells .cell:hover {
-    transform: translateY(-5px);
 }
 
 .skills-section .cells .cell img {
@@ -213,11 +193,6 @@ nav .right a span {
     object-fit: cover;
     border-radius: 3px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease;
-}
-
-.project-gallery img:hover {
-    transform: scale(1.03);
 }
 
 
@@ -266,12 +241,6 @@ nav .right a span {
     background-color: rgba(255, 255, 255, 0.5);
     border: 1.5px solid #d3d3d3;
     border-radius: 8px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.info-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
 .info-card i {
@@ -297,11 +266,6 @@ nav .right a span {
 .info-text a {
     font-size: 14px;
     color: black;
-    transition: color 0.2s;
-}
-
-.info-text a:hover {
-    color: var(--link-color);
 }
 
 .contact-form-wrapper {
@@ -340,13 +304,6 @@ nav .right a span {
     border-radius: 6px;
     background-color: #fff;
     outline: none;
-    transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    border-color: var(--link-color);
-    box-shadow: 0 0 0 3px rgba(74, 118, 238, 0.15);
 }
 
 .form-group textarea {
@@ -367,16 +324,7 @@ nav .right a span {
     border-radius: 6px;
     height: 50px;
     cursor: pointer;
-    transition: background-color 0.2s, transform 0.1s;
     margin-top: 10px;
-}
-
-.submit-btn:hover {
-    background-color: #365cce;
-}
-
-.submit-btn:active {
-    transform: scale(0.98);
 }
 
 @media (max-width: 850px) {
@@ -449,10 +397,6 @@ nav .right a span {
     nav .right a:last-child {
         background-color: transparent;
         padding: 0;
-    }
-    nav .right a:last-child:hover {
-        background-color: transparent;
-        color: var(--link-color);
     }
     nav .right a span {
         display: none;
